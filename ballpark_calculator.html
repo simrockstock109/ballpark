@@ -206,7 +206,7 @@
             const priceLow = financedAmountLow + moneyDown;
             const priceHigh = financedAmountHigh + moneyDown;
             const roundedLow = Math.floor(priceLow / 1000) * 1000 - 1;
-            const roundedHigh = (Math.floor(priceHigh / 1000) * 1000 - 1) - 1000;
+            const roundedHigh = Math.floor(priceHigh / 1000) * 1000 - 1;
             const finalPriceLow = Math.max(0, roundedLow);
             const finalPriceHigh = Math.max(0, roundedHigh);
             reverseResultElement.textContent = `$${finalPriceLow} - $${finalPriceHigh}`;
